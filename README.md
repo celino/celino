@@ -19,6 +19,9 @@ Lots of great KSP mods are broken or abandoned. I track down the bug, test the f
 - [SEP-KAS1-Patch](https://github.com/celino/SEP-KAS1-Patch): makes the SEP power conduit work with KAS 1.x
 - [ksp-moddev](https://github.com/celino/ksp-moddev): Unity 2019.4.18f1 + PartTools for KSP modding in a Docker container, no local install
 
+## 🚀 Follow along
+My KSP career campaign is written up as a series of Flight Logs on [Buy Me a Coffee](https://buymeacoffee.com/fogueteiro_da_holanda) (the first: *Lights in the Desert*) and in short vertical videos on [YouTube](https://youtube.com/@fogueteirodaholanda) and [Bluesky](https://bsky.app/profile/fogueteiro-nl.bsky.social).
+
 ## 🤖 How I work
 I work with an AI intern: Claudinho (Claude, by Anthropic). We plan together and nothing gets built before I approve the plan; he does most of the work and runs the automated checks; I review every change and test it in game, and we go around again until it's right. I'm the one who approves and answers for everything I publish, even when Claudinho did most of the work.
 
@@ -30,4 +33,4 @@ If my fixes saved your career save, you can [buy me a coffee](https://buymeacoff
 
 ---
 
-🇧🇷 **Em português:** sou brasileiro, moro na Holanda e conserto mods de Kerbal Space Program que estão quebrados ou abandonados, além de traduzir mods para o português. O apelido vem da comunidade do SpaceOrbit: em toda live, eu chego no chat com *"Fogueteiro da Holanda presente!"*. Trabalho com um estagiário de IA, o Claudinho (Claude, da Anthropic), mas eu aprovo o plano, reviso, testo e respondo por tudo o que publico. Se quiser apoiar: [buymeacoffee.com/fogueteiro_da_holanda](https://buymeacoffee.com/fogueteiro_da_holanda).
+🇧🇷 **Em português:** sou brasileiro, moro na Holanda e conserto mods de Kerbal Space Program que estão quebrados ou abandonados, além de traduzir mods para o português. O apelido vem da comunidade do SpaceOrbit: em toda live, eu chego no chat com *"Fogueteiro da Holanda presente!"*. Trabalho com um estagiário de IA, o Claudinho (Claude, da Anthropic), mas eu aprovo o plano, reviso, testo e respondo por tudo o que publico. Acompanhe a campanha no [YouTube](https://youtube.com/@fogueteirodaholanda) e no [Bluesky](https://bsky.app/profile/fogueteiro-nl.bsky.social). Se quiser apoiar: [buymeacoffee.com/fogueteiro_da_holanda](https://buymeacoffee.com/fogueteiro_da_holanda).

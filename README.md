@@ -20,6 +20,7 @@ Also Career Evolution, Time For Science and CKAN: [all my merged pull requests](
 
 **My own projects**
 - [SEPContracts](https://github.com/celino/SEPContracts): Contract Configurator contracts for the Surface Experiment Pack
+- [Space Salvage Contracts](https://github.com/celino/SpaceSalvageContracts): contracts that pay you to bring space debris home (early test build)
 - [SEP-KAS1-Patch](https://github.com/celino/SEP-KAS1-Patch): makes the SEP power conduit work with KAS 1.x
 - [Scribe](https://github.com/celino/Scribe): keeps a ledger in your save of when funds, science and reputation changed, and why
 - [ksp-moddev](https://github.com/celino/ksp-moddev): Unity 2019.4.18f1 + PartTools for KSP modding in a Docker container, no local install
